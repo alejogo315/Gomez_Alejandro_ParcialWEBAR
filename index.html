@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaiyodo Revoltech Spider-Man | Experiencia AR</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 40px 30px;
+      max-width: 420px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    }
+
+    .badge {
+      background: #e63946;
+      color: #fff;
+      font-size: 12px;
+      font-weight: bold;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 20px;
+      letter-spacing: 1px;
+      display: inline-block;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    p {
+      font-size: 14px;
+      color: #a0aab0;
+      margin-bottom: 25px;
+      line-height: 1.5;
+    }
+
+    .qr-container {
+      background: #ffffff;
+      padding: 15px;
+      border-radius: 16px;
+      display: inline-block;
+      margin-bottom: 25px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .qr-container img {
+      width: 200px;
+      height: 200px;
+      display: block;
+      object-fit: contain;
+    }
+
+    .btn-amazon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: linear-gradient(135deg, #FF9900 0%, #FFB84D 100%);
+      color: #111111;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 16px 24px;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 20px rgba(255, 153, 0, 0.4);
+    }
+
+    .btn-amazon:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(255, 153, 0, 0.6);
+    }
+
+    .btn-amazon:active {
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <span class="badge">Edición Coleccionista</span>
+    <h1>Kaiyodo Revoltech Spider-Man</h1>
+    <p>Escanea el código QR desde tu móvil para activar la experiencia en Realidad Aumentada o adquiere la figura directamente.</p>
+
+    <div class="qr-container">
+      <!-- Asegúrate de renombrar la imagen de tu QR a qr.png -->
+      <img src="qr.png" alt="Código QR Realidad Aumentada">
+    </div>
+
+    <a class="btn-amazon" href="https://www.amazon.com/Kaiyodo-Revoltech-NR105-Spider-Man-Non-scale/dp/B0FXZXBDMN/" target="_blank" rel="noopener noreferrer">
+      🛒 Comprar en Amazon
+    </a>
+  </div>
+
+</body>
+</html>
